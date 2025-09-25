@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moviex Free</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #000;
+            overflow: hidden;
+            height: 100vh;
+        }
+        
+        #websiteFrame {
+            width: 100%;
+            height: 100vh;
+            border: none;
+        }
+        
+        .loading {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: #000;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 18px;
+            z-index: 1000;
+        }
+    </style>
+</head>
+<body>
+  <iframe src="https://ad2bitcoin.com/ad.php?ref=Noor25p&width=728" marginwidth="0" marginheight="0" width="728" height="90" scrolling="no" border="0" frameborder="0"></iframe>
+    <div class="loading" id="loading">
+        opening movie cloud ...
+    </div>
+    
+    <iframe 
+        id="websiteFrame" 
+        src="https://www.revenuecpmgate.com/h2t12cfj?key=65994a8ce7994b1ce9c4d75f7a90529a"
+        title="Movie opening "
+        onload="hideLoading()"
+        allowfullscreen>
+    </iframe>
+
+    <script>
+        // Hide loading message when iframe loads
+        function hideLoading() {
+            document.getElementById('loading').style.display = 'none';
+        }
+        
+        // Reload iframe every 10 seconds
+        setInterval(function() {
+            document.getElementById('websiteFrame').src = document.getElementById('websiteFrame').src;
+            document.getElementById('loading').style.display = 'flex';
+        }, 10000);
+    </script>
+</body>
+</html>
